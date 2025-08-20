@@ -1,0 +1,5 @@
+Hello! World.
+Welcome to my first text file.
+In this file, I will ilustrate python file handling.
+The specific file handling methods will be explained.
+Demos  using specific codes will be provided.
